@@ -1,0 +1,32 @@
+body{
+    background-color: blueviolet;
+
+}
+form{
+    background-color: white;
+    width: 25%;
+    margin: 120px auto;
+    padding: 50px;
+    box-shadow: 10px 10px 5px rgb(82, 11, 77);
+    border-radius: 6px;
+
+}
+btn{
+    color: rgb(244, 252, 244);
+    background-color: blueviolet;
+    padding: 10px;
+    border-radius: 10px;
+    font-size: large;
+}
+input{
+    border-radius: 10px;
+    width: 300px;
+}
+label{
+    font-weight: bolder;
+    font-style: italic;
+}
+select{
+    border-radius: 10px;
+    width: 300px;
+}

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+   <html>
+   <head>
+       <title>Login Form</title>
+       <link rel="stylesheet" href="style.css">
+   </head>
+   <body>
+       <form action="submit.php" method="post">
+           <label for="fullname">FULLNAME:</label><br>
+           <input type="text" id="fullname" name="fullname" required><br><br>
+           <label for="email">EMAIL:</label><br>
+           <input type="email" id="email" name="email" required><br><br>
+           <label for="number">PHONE NUMBER:</label><br>
+           <input type="tel" id="number" name="number" required><br><br>
+           <label for="state">STATE:</label><br>
+           <select name="state" id="state">
+            <option value="">SELECT YOUR STATE</option>
+            <option value="abia">ABIA</option>
+            <option value="adamawa">ADAMAWA</option>
+            <option value="aakwa ibom">AKWA IBOM</option>
+            <option value="borno">ANAMBRA</option>
+            <option value="bauchi">BAUCHI</option>
+            <option value="bayelsa">BAYELSA</option>
+            <option value="benue">BENUE</option>
+            <option value="borno">BORNO</option>
+            <option value="cross river">CROSS RIVER</option>
+            <option value="delta">DELTA</option>
+            <option value="ebonyi">EBONYI</option>
+             <option value="edo">EDO</option>
+            <option value="ekiti">EKITI</option>
+            <option value="enugu">ENUGU</option>
+            <option value="gombe">GOMBE</option>
+            <option value="imo">IMO</option>
+            <option value="owerri">OWERRI</option>
+            <option value="jigawa">JIGAWA</option>
+            <option value="kaduna">KADUNA</option>
+            <option value="kano">KANO</option>
+            <option value="katsina">KATSINA</option>
+            <option value="kebbi">KEBBI</option>
+            <option value="kogi">KOGI</option>
+            <option value="kwara">KWARA</option>
+            <option value="illorin">ILLORIN</option>
+            <option value="lagos">LAGOS</option>
+            <option value="nasarawa">NASARAWA</option>
+            <option value="niger">NIGER</option>
+            <option value="ogun">OGUN</option>
+            <option value="ondo">ONDO</option>
+            <option value="osun">OSUN</option>
+            <option value="oyo">OYO</option>
+            <option value="plateau">PLATEAU</option>
+            <option value="rivers">RIVERS</option>
+            <option value="sokoto">SOKOTO</option>
+            <option value="taraba">TARABA</option>
+            <option value="yobe">YOBE</option>
+            <option value="zamfara">ZAMFARA</option>
+            <option value="abuja">FCT</option>
+           </select><br><br>
+           <label for="password">PASSWORD:</label><br>
+           <input type="password" id="password" name="password" required><br><br>
+           <input type="checkbox" id="check" name="check" required><u><p style="font-weight: bolder; color: green; font-style: italic;">
+            By clicking this check box you have
+            agreed that all informations provided here are correct and agreed to our terms </p></u>
+           <input type="submit" value="SIGNUP" style="color: aquamarine; background-color: blueviolet;">
+       </form>
+   </body>
+   </html>
